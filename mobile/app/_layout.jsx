@@ -5,7 +5,10 @@ import SafeScreen from "@/components/SafeScreen";
 
 export default function RootLayout() {
   return (
-    <ClerkProvider tokenCache={tokenCache}>
+    <ClerkProvider
+      publishableKey="pk_test_Z2VudGxlLW1vc3F1aXRvLTIxLmNsZXJrLmFjY291bnRzLmRldiQ"
+      tokenCache={tokenCache}
+    >
       <SafeScreen>
         <Slot />
       </SafeScreen>
