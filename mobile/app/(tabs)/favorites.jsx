@@ -28,7 +28,7 @@ const FavoritesScreen = () => {
           ...favorite,
           id: favorite.recipeId,
         }));
-
+//created for error
         setFavoriteRecipes(transformedFavorites);
       } catch (error) {
         console.log("Error loading favorites", error);
@@ -37,7 +37,7 @@ const FavoritesScreen = () => {
         setLoading(false);
       }
     };
-
+ 
     loadFavorites();
   }, [user.id]);
 
